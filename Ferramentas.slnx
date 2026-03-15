@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/JuntarPdf/">
+    <Project Path="JuntarPdf/Ferramentas.JuntarPdf.Tests/Ferramentas.JuntarPdf.Tests.csproj" />
+    <Project Path="JuntarPdf/Ferramentas.JuntarPdf/Ferramentas.JuntarPdf.csproj" />
+  </Folder>
+</Solution>
